@@ -1,25 +1,118 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+  <!-- Generic sedan, side elevation, drawn as a technical line drawing. Deliberately not any
+       real make or model. The car sits between x 175-805 and y 150-336 so the page's crops
+       (mobile sides, vehicle-page top and bottom) and the button in the lower left never cut
+       into it. -->
   <defs>
-    <radialGradient id="bg"><stop stop-color="#253e56"/><stop offset="1" stop-color="#0c1420"/></radialGradient>
-    <linearGradient id="paint" x2=".2" y2="1"><stop stop-color="#b8c9d8"/><stop offset=".24" stop-color="#748c9f"/><stop offset=".5" stop-color="#344e65"/><stop offset="1" stop-color="#152838"/></linearGradient>
-    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#416079"/><stop offset="1" stop-color="#0d1d2a"/></linearGradient>
-    <linearGradient id="hood" x2=".8" y2="1"><stop stop-color="#8ba4b8"/><stop offset="1" stop-color="#3c5970"/></linearGradient>
+    <pattern id="fine" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#9fc3dd" stroke-opacity=".05"/>
+    </pattern>
+    <pattern id="coarse" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#9fc3dd" stroke-opacity=".09"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".6">
+      <stop stop-color="#1b3047"/><stop offset="1" stop-color="#0c1420"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22384d"/><stop offset=".55" stop-color="#172a3c"/><stop offset="1" stop-color="#101e2c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2b4660"/><stop offset="1" stop-color="#0f1c29"/>
+    </linearGradient>
+    <marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M5 0V10" stroke="#7fa3bd" stroke-width="1.2"/>
+    </marker>
   </defs>
-  <rect width="900" height="460" fill="url(#bg)"/>
-  <ellipse cx="465" cy="359" rx="335" ry="38" fill="#030810" opacity=".7"/>
-  <path d="M80 355 820 355M150 393H760" stroke="#466078" opacity=".22"/>
-  <path d="m164 274 159-47 91-83 194-6 124 80 67 61-14 61-587 10-40-33Z" fill="url(#paint)" stroke="#6a8499" stroke-width="2"/>
-  <path d="m323 227 91-83 194-6 124 80-209 39Z" fill="url(#hood)"/>
-  <path d="m348 224 77-66 77-3 11 87Z" fill="url(#glass)" stroke="#a6bdce"/>
-  <path d="m521 155 78-4 94 64-161 27Z" fill="url(#glass)" stroke="#a6bdce"/>
-  <path d="m174 275 164-43 185 26-197 51Z" fill="url(#hood)"/>
-  <path d="m327 309 196-51 209-40 67 61-14 61-458 10Z" fill="url(#paint)"/>
-  <path d="m531 257 10 77m112-99 20 94m-123-59 24-4m100-14 20-4" stroke="#172e42" stroke-width="3"/>
-  <path d="m174 282 82 10-5 14-78-10m113 1 38 10-2 14-40-9" fill="#daefff"/>
-  <path d="m180 316 136 21v12l-128-18Z" fill="#07131e"/>
-  <path d="m778 273 15 8-4 20-13-4" fill="#e98978"/>
-  <g fill="#09111b" stroke="#1a2937" stroke-width="5"><ellipse cx="408" cy="335" rx="48" ry="60"/><ellipse cx="727" cy="303" rx="37" ry="49"/></g>
-  <g fill="#8a9faf" stroke="#364c60" stroke-width="7"><ellipse cx="408" cy="335" rx="29" ry="40"/><ellipse cx="727" cy="303" rx="22" ry="31"/></g>
-  <g stroke="#22394d" stroke-width="5"><path d="M408 298v74m-27-37h54m-43-25 32 50m0-50-32 50M727 274v58m-20-29h40m-32-20 24 40m0-40-24 40"/></g>
-  <path d="m174 275 150 34m203-57 205-34" stroke="#bed6e8" stroke-width="2" opacity=".8"/>
+
+  <rect width="900" height="460" fill="url(#glow)"/>
+  <rect width="900" height="460" fill="url(#fine)"/>
+  <rect width="900" height="460" fill="url(#coarse)"/>
+
+  <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#7fa3bd" font-size="11" letter-spacing="1.2">
+    <text x="28" y="34">FIG. 1   GENERIC VEHICLE · SIDE ELEVATION</text>
+    <text x="28" y="52" fill-opacity=".7">NOT TO SCALE · NOT A SPECIFIC MAKE OR MODEL</text>
+  </g>
+
+  <g transform="translate(-25 0)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ground and shadow -->
+    <ellipse cx="515" cy="338" rx="330" ry="9" fill="#04080e" opacity=".75"/>
+    <path d="M140 336H890" stroke="#6f93ad" stroke-width="1.2"/>
+
+    <!-- overall length dimension -->
+    <g stroke="#7fa3bd" stroke-width="1" fill="none">
+      <path d="M200 140V104M830 140V104" stroke-dasharray="2 4"/>
+      <path d="M200 112H830" marker-start="url(#tick)" marker-end="url(#tick)"/>
+    </g>
+    <rect x="455" y="104" width="120" height="16" fill="#0f1a28"/>
+    <text x="515" y="116" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#9cbcd3">OVERALL LENGTH</text>
+
+    <!-- overall height dimension -->
+    <g stroke="#7fa3bd" stroke-width="1" fill="none">
+      <path d="M395 154H868" stroke-dasharray="2 4"/>
+      <path d="M860 154V336" marker-start="url(#tick)" marker-end="url(#tick)"/>
+    </g>
+    <text transform="translate(876 245) rotate(-90)" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#9cbcd3">HEIGHT</text>
+
+    <!-- body shell -->
+    <path fill="url(#body)" stroke="#d3e6f4" stroke-width="2.2" d="
+      M210 312 L280 312 A54 54 0 1 1 380 312 L630 312 A54 54 0 1 1 730 312 L808 312
+      C820 312 826 304 828 292 L830 266 C830 254 824 248 812 246
+      C740 238 680 230 630 224 C598 200 568 176 538 162
+      C492 150 432 150 392 156 C356 170 324 196 300 214
+      L232 222 C216 224 206 232 204 246 L200 288 C200 302 204 310 210 312 Z"/>
+
+    <!-- side glass, split by the B-pillar -->
+    <path fill="url(#glass)" stroke="#9fc0d8" stroke-width="1.4" d="
+      M612 222 C588 202 564 184 540 172 C500 163 440 162 406 167
+      C380 178 354 196 334 214 L326 222 Z"/>
+    <path fill="#172a3c" stroke="#9fc0d8" stroke-width="1.2" d="M476 222 L490 222 L486 165 L473 166 Z"/>
+    <!-- glass highlight -->
+    <path d="M522 178 L552 178 L578 208" fill="none" stroke="#cfe3f2" stroke-opacity=".18" stroke-width="5"/>
+
+    <!-- shoulder line, sill, belt -->
+    <path d="M206 246 C400 238 620 242 826 258" fill="none" stroke="#9fc0d8" stroke-opacity=".55" stroke-width="1.2"/>
+    <path d="M384 300 H626" fill="none" stroke="#9fc0d8" stroke-opacity=".55" stroke-width="1.2"/>
+    <path d="M232 222 H630" fill="none" stroke="#9fc0d8" stroke-opacity=".7" stroke-width="1.2"/>
+
+    <!-- door shut lines -->
+    <g fill="none" stroke="#8fb2cb" stroke-width="1.4">
+      <path d="M622 224 C624 252 624 282 623 312"/>
+      <path d="M483 224 L485 312"/>
+      <path d="M352 224 C356 234 364 244 372 246 A62 62 0 0 1 391 302"/>
+    </g>
+    <!-- door handles -->
+    <g fill="#0f1c29" stroke="#b9d3e6" stroke-width="1.2">
+      <rect x="552" y="236" width="30" height="7" rx="3.5"/>
+      <rect x="412" y="236" width="30" height="7" rx="3.5"/>
+    </g>
+    <!-- mirror -->
+    <path d="M604 220 C606 206 622 202 632 208 L630 220 Z" fill="#1d3247" stroke="#d3e6f4" stroke-width="1.4"/>
+    <!-- fuel door -->
+    <rect x="252" y="230" width="22" height="18" rx="3" fill="none" stroke="#8fb2cb" stroke-width="1.2"/>
+
+    <!-- lamps -->
+    <path d="M826 256 L794 252 C786 258 788 266 798 268 L829 270 Z" fill="#dff3ff" fill-opacity=".85" stroke="#eaf6ff" stroke-width="1.2"/>
+    <path d="M204 238 L234 234 L236 250 L202 256 Z" fill="#e2988c" fill-opacity=".8" stroke="#f0b4a9" stroke-width="1.2"/>
+    <!-- bumpers -->
+    <path d="M792 296 H826" stroke="#9fc0d8" stroke-opacity=".6" stroke-width="1.2"/>
+    <path d="M202 296 H262" stroke="#9fc0d8" stroke-opacity=".6" stroke-width="1.2"/>
+
+    <!-- wheels: tire, rim, five spokes, hub -->
+    <g id="wheel" transform="translate(330 292)">
+      <circle r="44" fill="#0a1119" stroke="#d3e6f4" stroke-width="2"/>
+      <circle r="31" fill="#1b2e40" stroke="#b9d3e6" stroke-width="1.4"/>
+      <circle r="22" fill="none" stroke="#6f93ad" stroke-width="1" stroke-dasharray="3 3"/>
+      <g stroke="#cfe3f2" stroke-width="5" stroke-linecap="round">
+        <path d="M0 -9V-28"/><path d="M0 -9V-28" transform="rotate(72)"/><path d="M0 -9V-28" transform="rotate(144)"/>
+        <path d="M0 -9V-28" transform="rotate(216)"/><path d="M0 -9V-28" transform="rotate(288)"/>
+      </g>
+      <circle r="8" fill="#0f1c29" stroke="#cfe3f2" stroke-width="1.6"/>
+    </g>
+    <use href="#wheel" transform="translate(350 0)"/>
+
+    <!-- wheel centre marks -->
+    <g stroke="#7fa3bd" stroke-width="1" stroke-dasharray="4 4">
+      <path d="M330 232V352M680 232V352"/>
+    </g>
+  </g>
 </svg>
